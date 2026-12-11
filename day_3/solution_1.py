@@ -1,15 +1,65 @@
 import input_1
 
-# Example input from the puzzle, and its expected answer.
-test_puzzle_input = """PASTE_EXAMPLE_HERE"""
-
+# Example maps from the part 1 question, with their expected square counts.
 tests = {
+    """#...#
+.....
+.....
+.....
+#...#""": 1,
+    """.#..#
+.....
+.....
+.#..#
+.....""": 1,
+    """.....
+.....
+.##..
+.##..
+.....""": 1,
+    """#.###
+.##.#
+##.##
+.#.#.
+.##.#""": 1,
+    """#..#
+.##.
+.##.
+#..#""": 2,
+    """#...#
+.....
+..#.#
+.....
+#.#.#""": 2,
+    """#...#..
+.......
+..#...#
+.......
+#...#..
+.......
+..#...#""": 2,
+    """.##..
+.##.#
+.....
+#.##.
+..##.""": 2,
+    """#.#.#
+.....
+#.#.#
+.....
+#.#.#""": 5,
+    """#####
+#####
+#####
+#####
+#####""": 30,
 }
 
 
 def solve(puzzle_input):
-    # TODO: write the solution for part 1
-    raise NotImplementedError
+    matrix = [[line for line in lines] for lines in puzzle_input.split('\n')]
+    print(matrix)
+    breakpoint()
 
 
 def test():
